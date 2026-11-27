@@ -1,0 +1,102 @@
+{
+  "dataset": "synthetic ordered borrower-like features; no customer data",
+  "split": "ordered 60% fit / 20% calibration / 20% test",
+  "models": {
+    "logistic": {
+      "raw": {
+        "n": 500,
+        "positive_rate": 0.534,
+        "roc_auc": 0.8588513285431837,
+        "average_precision": 0.8737672565266196,
+        "brier": 0.15485965966758442
+      },
+      "calibrated": {
+        "n": 500,
+        "positive_rate": 0.534,
+        "roc_auc": 0.8588513285431837,
+        "average_precision": 0.8737672565266196,
+        "brier": 0.15530019821199692
+      },
+      "reliability": [
+        {
+          "bin": 0,
+          "n": 110,
+          "mean_probability": 0.10192659069197654,
+          "default_rate": 0.1
+        },
+        {
+          "bin": 1,
+          "n": 89,
+          "mean_probability": 0.29230404335994203,
+          "default_rate": 0.3258426966292135
+        },
+        {
+          "bin": 2,
+          "n": 111,
+          "mean_probability": 0.4921649601105091,
+          "default_rate": 0.5675675675675675
+        },
+        {
+          "bin": 3,
+          "n": 82,
+          "mean_probability": 0.6992056732649624,
+          "default_rate": 0.7560975609756098
+        },
+        {
+          "bin": 4,
+          "n": 108,
+          "mean_probability": 0.8861170049714481,
+          "default_rate": 0.9444444444444444
+        }
+      ]
+    },
+    "boosting": {
+      "raw": {
+        "n": 500,
+        "positive_rate": 0.534,
+        "roc_auc": 0.8687209657456078,
+        "average_precision": 0.8881873965320694,
+        "brier": 0.14804552862429443
+      },
+      "calibrated": {
+        "n": 500,
+        "positive_rate": 0.534,
+        "roc_auc": 0.8687209657456078,
+        "average_precision": 0.8881873965320694,
+        "brier": 0.1512057966965947
+      },
+      "reliability": [
+        {
+          "bin": 0,
+          "n": 118,
+          "mean_probability": 0.11824923317457728,
+          "default_rate": 0.11864406779661017
+        },
+        {
+          "bin": 1,
+          "n": 103,
+          "mean_probability": 0.296889860332117,
+          "default_rate": 0.33980582524271846
+        },
+        {
+          "bin": 2,
+          "n": 95,
+          "mean_probability": 0.5092465826249376,
+          "default_rate": 0.5368421052631579
+        },
+        {
+          "bin": 3,
+          "n": 88,
+          "mean_probability": 0.6977467670303135,
+          "default_rate": 0.8522727272727273
+        },
+        {
+          "bin": 4,
+          "n": 96,
+          "mean_probability": 0.9002129336913205,
+          "default_rate": 0.9583333333333334
+        }
+      ]
+    }
+  }
+}
